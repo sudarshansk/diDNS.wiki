@@ -1,0 +1,7 @@
+Welcome to the diDNS wiki!
+
+diDNS stands for distributed DNS. This project consists of a highly available replicated DNS server which uses the Paxos protocol commonly used in distributed applications to ensure fault-tolerance, reliability and consistency of updates.
+
+The Domain Name System (DNS) is a hierarchical decentralized naming system for computers, services, or other resources connected to the Internet or a private network. It associates various information with domain names assigned to each of the participating entities. Most prominently, it translates more readily memorized domain names to the numerical IP addresses needed for locating and identifying computer services and devices with the underlying network protocols.The Internet maintains two principal namespaces, the domain name hierarchy and the Internet Protocol (IP) address spaces. The Domain Name System maintains the domain name hierarchy and provides translation services between it and the address spaces. Internet name servers and a communication protocol implement the Domain Name System.A DNS name server is a server that stores the DNS records for a domain; a DNS name server responds with answers to queries against its database.
+
+Paxos is a family of protocols for solving consensus in a network of unreliable processors. Consensus is the process of agreeing on one result among a group of participants. This problem becomes difficult when the participants or their communication medium may experience failures. 
